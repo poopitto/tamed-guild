@@ -2,3 +2,4 @@
 
 - 2024-09-26: update license headers
 - 2024-09-26: wire up wallet connect
+- 2024-09-26: bump dependency versions
