@@ -5,3 +5,4 @@
 - 2024-09-26: bump dependency versions
 - 2024-09-29: add pinata upload helper
 - 2024-10-08: update README with setup instructions
+- 2024-10-08: fix mint logic edge case
