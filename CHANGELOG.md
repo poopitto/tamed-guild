@@ -6,3 +6,4 @@
 - 2024-09-29: add pinata upload helper
 - 2024-10-08: update README with setup instructions
 - 2024-10-08: fix mint logic edge case
+- 2024-10-10: add frontend skeleton
