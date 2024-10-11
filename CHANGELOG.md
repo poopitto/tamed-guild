@@ -8,3 +8,4 @@
 - 2024-10-08: fix mint logic edge case
 - 2024-10-10: add frontend skeleton
 - 2024-10-10: add metadata generation script
+- 2024-10-11: document deployment steps
