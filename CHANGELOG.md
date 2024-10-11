@@ -9,3 +9,4 @@
 - 2024-10-10: add frontend skeleton
 - 2024-10-10: add metadata generation script
 - 2024-10-11: document deployment steps
+- 2024-10-11: wire up wallet connect
