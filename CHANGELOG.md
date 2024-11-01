@@ -11,3 +11,4 @@
 - 2024-10-11: document deployment steps
 - 2024-10-11: wire up wallet connect
 - 2024-10-30: update license headers
+- 2024-11-01: document deployment steps
