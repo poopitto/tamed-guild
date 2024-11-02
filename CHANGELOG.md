@@ -14,3 +14,4 @@
 - 2024-11-01: document deployment steps
 - 2024-11-02: add security notes
 - 2024-11-02: add opensea metadata fields
+- 2024-11-02: wire up wallet connect
