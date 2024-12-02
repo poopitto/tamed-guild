@@ -17,3 +17,4 @@
 - 2024-11-02: wire up wallet connect
 - 2024-11-03: refactor contract for gas efficiency
 - 2024-11-03: add security notes
+- 2024-12-02: bump dependency versions
