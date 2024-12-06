@@ -20,3 +20,4 @@
 - 2024-12-02: bump dependency versions
 - 2024-12-06: add events for tracking
 - 2024-12-06: reduce contract size
+- 2024-12-06: document deployment steps
