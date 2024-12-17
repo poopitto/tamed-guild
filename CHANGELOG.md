@@ -23,3 +23,4 @@
 - 2024-12-06: document deployment steps
 - 2024-12-07: bump dependency versions
 - 2024-12-07: add tests for the allowlist
+- 2024-12-17: add tests for the allowlist
