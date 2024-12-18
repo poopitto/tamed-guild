@@ -26,3 +26,4 @@
 - 2024-12-17: add tests for the allowlist
 - 2024-12-17: add CI workflow
 - 2024-12-18: add pinata upload helper
+- 2024-12-18: optimize tokenURI loop
