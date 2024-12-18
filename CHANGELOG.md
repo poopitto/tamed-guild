@@ -25,3 +25,4 @@
 - 2024-12-07: add tests for the allowlist
 - 2024-12-17: add tests for the allowlist
 - 2024-12-17: add CI workflow
+- 2024-12-18: add pinata upload helper
