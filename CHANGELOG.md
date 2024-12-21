@@ -27,3 +27,4 @@
 - 2024-12-17: add CI workflow
 - 2024-12-18: add pinata upload helper
 - 2024-12-18: optimize tokenURI loop
+- 2024-12-21: add metadata generation script
