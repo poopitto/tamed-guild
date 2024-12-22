@@ -28,3 +28,4 @@
 - 2024-12-18: add pinata upload helper
 - 2024-12-18: optimize tokenURI loop
 - 2024-12-21: add metadata generation script
+- 2024-12-22: add opensea metadata fields
