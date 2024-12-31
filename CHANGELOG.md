@@ -30,3 +30,4 @@
 - 2024-12-21: add metadata generation script
 - 2024-12-22: add opensea metadata fields
 - 2024-12-22: add security notes
+- 2024-12-31: add initial project scaffold
