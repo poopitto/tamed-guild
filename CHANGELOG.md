@@ -35,3 +35,4 @@
 - 2024-12-31: wire up wallet connect
 - 2025-01-03: update contract compiler
 - 2025-01-05: document deployment steps
+- 2025-01-08: add batch mint support
