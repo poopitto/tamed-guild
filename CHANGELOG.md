@@ -37,3 +37,4 @@
 - 2025-01-05: document deployment steps
 - 2025-01-08: add batch mint support
 - 2025-01-10: add frontend skeleton
+- 2025-01-10: add batch mint support
