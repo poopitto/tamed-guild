@@ -40,3 +40,4 @@
 - 2025-01-10: add batch mint support
 - 2025-01-13: update contract compiler
 - 2025-01-13: add batch mint support
+- 2025-01-16: bump dependency versions
