@@ -46,3 +46,4 @@
 - 2025-01-21: add frontend skeleton
 - 2025-01-22: add security notes
 - 2025-01-22: add events for tracking
+- 2025-01-22: add tests for the allowlist
