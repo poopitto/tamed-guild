@@ -44,3 +44,4 @@
 - 2025-01-17: bump dependency versions
 - 2025-01-17: document deployment steps
 - 2025-01-21: add frontend skeleton
+- 2025-01-22: add security notes
