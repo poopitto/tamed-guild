@@ -50,3 +50,4 @@
 - 2025-02-03: add collection config
 - 2025-02-03: add frontend skeleton
 - 2025-02-03: style landing page
+- 2025-02-04: update contract compiler
