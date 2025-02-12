@@ -53,3 +53,4 @@
 - 2025-02-04: update contract compiler
 - 2025-02-06: add opensea metadata fields
 - 2025-02-12: add CI workflow
+- 2025-02-12: fix nonce handling in mint
