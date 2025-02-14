@@ -54,3 +54,4 @@
 - 2025-02-06: add opensea metadata fields
 - 2025-02-12: add CI workflow
 - 2025-02-12: fix nonce handling in mint
+- 2025-02-14: style landing page
