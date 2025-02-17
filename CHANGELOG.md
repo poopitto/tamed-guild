@@ -56,3 +56,4 @@
 - 2025-02-12: fix nonce handling in mint
 - 2025-02-14: style landing page
 - 2025-02-14: fix mint logic edge case
+- 2025-02-17: add pinata upload helper
